@@ -47,7 +47,7 @@ Throughout this review, the term **pipeline** refers to the workflow proposed by
 
 The review followed the **Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA)** methodology (Page et al., 2021) to support transparency and reproducibility.
 
-Rather than using keyword-based database searches as the primary identification strategy, the review adopted **two-stage snowballing**, using three existing surveys on related work generation as its starting point: Li and Ouyang (2022), Justitia and Wang (2022), and Li and Ouyang (2024).
+Rather than using keyword-based database searches as the primary identification strategy, the review adopted **two-stage snowballing**, using three existing surveys on related work generation as its starting point: [Li and Ouyang (2022)](https://arxiv.org/abs/2201.01880), [Justitia and Wang (2022)](https://doi.org/10.1109/ISITIA56226.2022.9855331), and [Li and Ouyang (2024)](https://arxiv.org/abs/2404.11588).
 
 The first stage involved forward snowballing from the surveys and their primary studies. The second stage applied backward and forward snowballing to the nine studies retained following full-text screening. Both stages used [Semantic Scholar](https://www.semanticscholar.org/), with a [custom API script](https://zenodo.org/records/11154875) supporting the consistent retrieval of references and citations.
 
@@ -85,17 +85,17 @@ The following table provides an overview of the included studies, including publ
 
 | Reference | Paper title | Year | Code availability | Stages | Purpose |
 |---|---|---|---|---|---|
-| Shi et al. (2023) | Towards a Unified Framework for Reference Retrieval and Related Work Generation | 2023 | No | Retrieval, Generation | Not mentioned |
-| Agarwal et al. (2024, 2025) | LitLLM: A Toolkit for Scientific Literature Review; LitLLMs, LLMs for Literature Review: Are we there yet? | 2024, 2025 | Yesᵃ | Retrieval, Generation | Draft |
-| Li and Ouyang (2025) | Explaining Relationships Among Research Papers | 2025 | Yesᵇ | Generation | Not mentioned |
-| Martin-Boyle et al. (2024) | Shallow Synthesis of Knowledge in GPT-Generated Texts: A Case Study in Automatic Related Work Composition | 2024 | No | Generation | Draft |
-| Li et al. (2025) | ChatCite: LLM Agent with Human Workflow Guidance for Comparative Literature Summary | 2025 | No | Generation | Draft |
-| Liu et al. (2025) | Select, Read, and Write: A Multi-Agent Framework of Full-Text-based Related Work Generation | 2025 | No | Generation | Draft |
-| Ma et al. (2025) | Refinement and Revision in Academic Writing: Integrating Multi-source Knowledge and LLMs with Delta Feedback | 2025 | No | Generation | Draft |
-| Beger and Henneking (2025) | Citegeist: Automated Generation of Related Work Analysis on the arXiv Corpus | 2025 | Yesᶜ | Retrieval, Generation | Not mentioned |
-| Zhang et al. (2025d) | LitFM: A Retrieval Augmented Structure-aware Foundation Model For Citation Graphs | 2025 | Yesᵈ | Retrieval, Generation | Not mentioned |
-| Zhang et al. (2025g) | Mixture of Knowledge Minigraph Agents for Literature Review Generation | 2025 | No | Generation | Not mentioned |
-| Li and Ouyang (2026) | GRASP: Graph-Reasoning Aided Survey Planning for High-Fidelity Related Work Generation | 2026 | Yesᵉ | Generation | Not mentioned |
+| [Shi et al. (2023)](https://aclanthology.org/2023.findings-emnlp.385/) | Towards a Unified Framework for Reference Retrieval and Related Work Generation | 2023 | No | Retrieval, Generation | Not mentioned |
+| Agarwal et al. ([2024](https://arxiv.org/abs/2402.01788), [2025](https://mlanthology.org/tmlr/2025/agarwal2025tmlr-litllms/)) | LitLLM: A Toolkit for Scientific Literature Review; LitLLMs, LLMs for Literature Review: Are we there yet? | 2024, 2025 | Yesᵃ | Retrieval, Generation | Draft |
+| [Li and Ouyang (2025)](https://aclanthology.org/2025.coling-main.73/) | Explaining Relationships Among Research Papers | 2025 | Yesᵇ | Generation | Not mentioned |
+| [Martin-Boyle et al. (2024)](https://arxiv.org/abs/2402.12255) | Shallow Synthesis of Knowledge in GPT-Generated Texts: A Case Study in Automatic Related Work Composition | 2024 | No | Generation | Draft |
+| [Li et al. (2025)](https://aclanthology.org/2025.coling-main.244/) | ChatCite: LLM Agent with Human Workflow Guidance for Comparative Literature Summary | 2025 | No | Generation | Draft |
+| [Liu et al. (2025)](https://aclanthology.org/2025.findings-acl.366/) | Select, Read, and Write: A Multi-Agent Framework of Full-Text-based Related Work Generation | 2025 | No | Generation | Draft |
+| [Ma et al. (2025)](https://doi.org/10.1016/j.eswa.2025.127226) | Refinement and Revision in Academic Writing: Integrating Multi-source Knowledge and LLMs with Delta Feedback | 2025 | No | Generation | Draft |
+| [Beger and Henneking (2025)](https://arxiv.org/abs/2503.23229) | Citegeist: Automated Generation of Related Work Analysis on the arXiv Corpus | 2025 | Yesᶜ | Retrieval, Generation | Not mentioned |
+| [Zhang et al. (2025d)](https://doi.org/10.1145/3711896.3737028) | LitFM: A Retrieval Augmented Structure-aware Foundation Model For Citation Graphs | 2025 | Yesᵈ | Retrieval, Generation | Not mentioned |
+| [Zhang et al. (2025g)](https://doi.org/10.1609/aaai.v39i24.34796) | Mixture of Knowledge Minigraph Agents for Literature Review Generation | 2025 | No | Generation | Not mentioned |
+| [Li and Ouyang (2026)](https://aclanthology.org/2026.findings-acl.1815/) | GRASP: Graph-Reasoning Aided Survey Planning for High-Fidelity Related Work Generation | 2026 | Yesᵉ | Generation | Not mentioned |
 
 The superscript references indicate the publicly available code and associated resources.
 
