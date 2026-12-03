@@ -55,25 +55,7 @@ The first stage involved forward snowballing from the surveys and their primary 
 
 The following flow diagram illustrates the identification, screening, eligibility assessment, and inclusion of studies across the two snowballing stages.
 
-```mermaid
-flowchart TD
-  A["First stage: forward snowballing<br/>21 primary studies and 3 surveys"] --> B["861 records identified"]
-  B --> C["854 records screened"]
-  B --> D["7 duplicates removed"]
-  C --> E["19 full texts assessed"]
-  C --> F["835 records excluded"]
-  E --> G["9 studies included"]
-  E --> H["10 full texts excluded"]
-  G --> I["Second stage: backward and forward snowballing<br/>462 references and 274 citing publications"]
-  I --> J["704 records screened"]
-  I --> K["32 duplicates removed"]
-  J --> L["16 full texts assessed"]
-  J --> M["688 records excluded"]
-  L --> N["2 additional studies included"]
-  L --> O["14 full texts excluded"]
-  G --> P["11 distinct pipelines included"]
-  N --> P
-```
+![PRISMA flow diagram showing the two-stage snowballing process and inclusion of 11 related work generation pipelines](./images/PRISMA_Flowchart.webp)
 
 Overall, the review identified **11 distinct related work generation pipelines**, comprising nine studies selected during the first stage and two additional studies identified during the second stage.
 
@@ -172,3 +154,4 @@ The following directory contains the supporting materials.
 | Directory | Description |
 |---|---|
 | [Appendices](./Appendices) | Supporting research materials associated with the systematic review. |
+| [images](./images) | Original PRISMA flowchart illustrating the two-stage study selection process. |
