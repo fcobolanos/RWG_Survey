@@ -29,7 +29,7 @@ The findings indicate that existing pipelines primarily approach related work ge
 
 ## 🎯 Task Definition
 
-Following Hoang and Kan (2010), related work generation is defined as the task of automatically producing the related work section of a scientific paper. Given a **target paper** and a **set of cited papers**, the objective is to identify relevant prior studies and generate a coherent, contextualised account of their contributions in relation to the target paper.
+Following [Hoang and Kan (2010)](https://aclanthology.org/C10-2049/), related work generation is defined as the task of automatically producing the related work section of a scientific paper. Given a **target paper** and a **set of cited papers**, the objective is to identify relevant prior studies and generate a coherent, contextualised account of their contributions in relation to the target paper.
 
 The target paper provides the research context, while the cited papers constitute the source material used to construct the related work section.
 
@@ -45,7 +45,7 @@ Throughout this review, the term **pipeline** refers to the workflow proposed by
 
 ## 🔬 Review Methodology
 
-The review followed the **Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA)** methodology (Page et al., 2021) to support transparency and reproducibility.
+The review followed the **Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA)** methodology ([Page et al., 2021](https://doi.org/10.1016/j.ijsu.2021.105906)) to support transparency and reproducibility.
 
 Rather than using keyword-based database searches as the primary identification strategy, the review adopted **two-stage snowballing**, using three existing surveys on related work generation as its starting point: [Li and Ouyang (2022)](https://arxiv.org/abs/2201.01880), [Justitia and Wang (2022)](https://doi.org/10.1109/ISITIA56226.2022.9855331), and [Li and Ouyang (2024)](https://arxiv.org/abs/2404.11588).
 
