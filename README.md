@@ -1,5 +1,12 @@
 # A Systematic Review of LLM-Based Related Work Generation
 
+<p align="center">
+  <a href="#-review-methodology"><img alt="Review Methodology" src="https://img.shields.io/badge/Review_Methodology-475569?style=for-the-badge"></a>
+  <a href="#-included-studies"><img alt="Included Studies" src="https://img.shields.io/badge/Included_Studies-475569?style=for-the-badge"></a>
+  <a href="#-synthesis-of-research-gaps"><img alt="Research Gaps" src="https://img.shields.io/badge/Research_Gaps-475569?style=for-the-badge"></a>
+  <a href="./data"><img alt="Extracted Data" src="https://img.shields.io/badge/Extracted_Data-2563eb?style=for-the-badge"></a>
+</p>
+
 This repository presents the supporting materials and findings of a systematic review examining **Large Language Model (LLM)-based pipelines for related work generation**. The review investigates how existing approaches formulate and implement the task, the extent to which they support scholarly literature review writing, and the research gaps that remain.
 
 The review adopts a PRISMA-informed methodology with two stages of snowballing and identifies **11 distinct pipelines** published between 2023 and 2026. Its findings provide an empirical basis for examining the limitations of existing approaches and opportunities for advancing computational support for literature review writing.
