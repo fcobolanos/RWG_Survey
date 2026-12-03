@@ -149,9 +149,10 @@ The detailed rationales and supporting evidence underpinning the identified rese
 
 The repository provides access to supporting research materials associated with the systematic review.
 
-The following directory contains the supporting materials.
+The following directories contain the supporting materials.
 
 | Directory | Description |
 |---|---|
 | [Appendices](./Appendices) | Supporting research materials associated with the systematic review. |
+| [data](./data) | Information extracted from the 11 studies included in the systematic review. |
 | [images](./images) | Original PRISMA flowchart illustrating the two-stage study selection process. |
